@@ -183,7 +183,7 @@ is about specific tokens.
 | Mid-2024–mid-2025 | align with, bolstered, crucial, emphasizing, enhance, enduring, fostering, highlighting, pivotal, showcasing, underscore, vibrant |
 | Mid-2025–mid-2026 | emphasizing, enhance, highlighting, showcasing (plus notability/attribution canned phrases) |
 | Mid-2026+ | challenge, clearer, dependable, echoed, foster, leverage, matters, multifaceted, practical, prioritize, quietly, steady, universally; often shorter sentences and heavier comma/period use |
-| Grok-ish extras | causal, empirical, correlate, underscore |
+| Model-dependent extras | causal, empirical, correlate, underscore |
 
 **Before:**
 > Additionally, a distinctive feature of Somali cuisine is the incorporation of
@@ -464,7 +464,7 @@ say what the thing does and stop.
 > negotiation.
 
 **After:**
-> Works on CVs, LinkedIn, and portfolios. Helps turn vague job lines into clear
+> Works on CVs, profiles, and portfolios. Helps turn vague job lines into clear
 > achievements a recruiter can understand.
 
 **Keep when real:** a concrete behavior note that changes how you use the tool
@@ -516,11 +516,11 @@ forced "weirdly X" stacks, cute metaphors that the surrounding copy never uses
 
 **Before:**
 > Reach for it when a draft feels generic, puffed up, or weirdly polite. When
-> your LinkedIn is mush.
+> your profile is mush.
 
 **After:**
 > Reach for it when a draft feels generic, inflated, or oddly polite. When your
-> LinkedIn is vague.
+> profile is vague.
 
 **Keep when earned:** the writer's real voice in a personal essay, chatty blog,
 or dialogue—where that slang already fits the piece. Do not paste it onto
@@ -594,13 +594,13 @@ gets interesting."
 **Forms:**
 - Chatbot citation markup: `citeturn0search0`, `oai_citation`,
   `contentReference[oaicite:0]`
-- Tracking params: `utm_source=chatgpt.com`, `utm_source=copilot.com`
+- Tracking params: `utm_source=` set to an AI assistant's domain
 - Unfilled placeholders already covered in pattern 25
 
 **Fix:** Strip markup tokens and AI-referrer UTM params; keep the URL if the
 link still matters.
 
-### 37. Hashtag stuffing (P0 on LinkedIn / investor posts; P2 on blogs)
+### 37. Hashtag stuffing (P0 on professional / investor posts; P2 on blogs)
 
 **Problem:** Trailing blocks of generic tags (`#AI #Innovation #Future #Leadership`).
 Rare in careful human posts; common in LLM social output at 6+ tags.

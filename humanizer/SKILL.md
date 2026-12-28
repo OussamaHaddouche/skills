@@ -1,12 +1,12 @@
 ---
 name: humanizer
-version: 1.2.0
+version: 1.2.1
 description: >-
   Remove AI writing tells from English or French prose. Use when editing or
   reviewing text that sounds generic, inflated, chatbot-like, clever-for-show,
   or like French management boilerplate (langue de bois), so it reads as
   natural human writing. Triggers: humanize, strip AI-isms, detect AI patterns,
-  enlever les IA-ismes, réécrire moins IA, mémo / LinkedIn FR qui sonne ChatGPT.
+  enlever les IA-ismes, réécrire moins IA, mémo ou post qui sonne IA.
 license: MIT
 metadata:
   author: Oussama Haddouche <oussama1haddouche2@gmail.com>
@@ -246,7 +246,7 @@ Load the FR file for the full list (tiers + before/afters). Headline groups:
 > didn't. Not for life advice or salary negotiation.
 
 **After:**
-> Works on CVs, LinkedIn, and portfolios. Helps turn vague job lines into clear
+> Works on CVs, profiles, and portfolios. Helps turn vague job lines into clear
 > achievements a recruiter can understand.
 
 ### Full rewrites

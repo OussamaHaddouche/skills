@@ -199,7 +199,7 @@ Merci pour cette question stimulante.
 Vous me demandez… ; Pour répondre à votre question… ;
 Regardons cela étape par étape ; Laissez-moi décomposer cela
 
-## Spécifique français (management / LinkedIn)
+## Spécifique français (management / posts professionnels)
 
 ### 31. Langue de bois managériale (P1)
 
