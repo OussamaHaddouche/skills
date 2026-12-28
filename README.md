@@ -18,6 +18,21 @@ npx skills add OussamaHaddouche/skills@tutor-mode
 npx skills add OussamaHaddouche/skills@career-coach
 ```
 
+### Claude (web and desktop)
+
+This repo is also a plugin marketplace. In Claude, open **Customize > Plugins**,
+click **Add > Add marketplace > Add from a repository**, and enter
+`OussamaHaddouche/skills`. Then install the plugins you want.
+
+### Claude Code
+
+```
+/plugin marketplace add OussamaHaddouche/skills
+/plugin install humanizer@oussama-skills
+```
+
+`tutor-mode` and `career-coach` install the same way.
+
 ## Skills
 
 ### [humanizer](./humanizer/)

@@ -1,0 +1,30 @@
+{
+  "name": "oussama-skills",
+  "description": "Reusable agent skills: natural writing, software engineering mentoring, and career materials.",
+  "owner": {
+    "name": "Oussama Haddouche"
+  },
+  "plugins": [
+    {
+      "name": "humanizer",
+      "description": "Remove AI writing tells from English or French prose.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./humanizer"]
+    },
+    {
+      "name": "tutor-mode",
+      "description": "Software engineering mentor that guides and reviews without taking over the code.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./tutor-mode"]
+    },
+    {
+      "name": "career-coach",
+      "description": "Audit or rewrite CVs, LinkedIn profiles, and portfolios for recruiters.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./career-coach"]
+    }
+  ]
+}
